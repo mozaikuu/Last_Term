@@ -11,3 +11,8 @@ dependencies = [
     "pygad>=3.5.0",
     "scikit-learn>=1.8.0",
 ]
+
+[tool.uv.workspace]
+members = [
+    "Sandoosh",
+]
